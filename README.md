@@ -3,7 +3,7 @@ Arduino Line Follower Code
 
 The components required for the line follower are given below:
 
-Arduino Uno/Nano/Mega/Mega 2560 - 1
+Arduino Uno/Nano/Mega/Mega 2560 - 1\n
 IR Sensors - 2 or 3
 Motor Driver (L298N) - 1
 3.7V Battery - 3
